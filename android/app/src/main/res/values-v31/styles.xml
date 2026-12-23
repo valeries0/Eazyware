@@ -1,0 +1,7 @@
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/ebox_splash</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ebox_splash_mark</item>
+        <item name="android:windowBackground">@color/ebox_splash</item>
+    </style>
+</resources>
